@@ -291,7 +291,7 @@
      - *破题*：定时器中断提供系统时基（`lv_tick_inc`），主循环周期调用 `lv_timer_handler()` 读取触摸输入、重绘脏区域并触发绑定在控件（Widgets）上的**事件回调函数 (Callback Function)**。
 - 🟢 **可合理挡回的边界**：
   - LVGL 底层抗锯齿矢量图形光栅化数学算法源码。
-
+constrai
 ---
 
 ### 17. Front-End Development Technologies（前端开发技术）

@@ -29,15 +29,15 @@
 - [x] Learn JavaScript
 - [x] Finish Front-End
 - [x] Write Draft
-- [ ] Prepare Mr.Li Interview
+- [x] Prepare Mr.Li Interview
 
 
 ### A few days
 
 Review:
-- [] Computer Organizing
+- [x] Computer Organizing
 - [ ] Data Structure
-- [ ] Computer Networks
+- [x] Computer Networks
 
 
 
